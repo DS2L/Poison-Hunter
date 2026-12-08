@@ -1,4 +1,4 @@
-# Poison-Hunter: Characterizing Ethereum Address Poisoning Attack (ACM CCS'24)
+# Poison-Hunter: Characterizing Ethereum Address Poisoning Attack
 Dataset of benign addresses and sample phishing addresses involved in the Ethereum address poisoning attacks.
 
 ## Ground-truth dataset we used to evaluate Poison-Hunter
